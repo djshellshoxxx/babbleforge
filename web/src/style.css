@@ -1,11 +1,11 @@
 :root {
-  --bg: #0d1117;
-  --panel: #161b22;
-  --panel2: #1c232c;
-  --line: #2a323c;
-  --text: #e6edf3;
-  --muted: #8b949e;
-  --accent: #58a6ff;
+  --bg: #0e1116;
+  --panel: #171b22;
+  --panel2: #1d222b;
+  --line: #2a303a;
+  --text: #e6e8ec;
+  --muted: #8a929e;
+  --accent: #e8532a;
   --accent2: #3fb950;
   --warn: #d29922;
   --bad: #f85149;
@@ -126,3 +126,6 @@ dialog::backdrop { background: rgba(0,0,0,.55); }
 .donate { max-width: 560px; }
 .xmr { display: block; word-break: break-all; font-size: 12px; padding: 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel2); user-select: all; }
 .donate .dlg-btns a.btn { text-decoration: none; }
+
+/* CDL neutral page background; product layout and signal colours are retained. */
+body { background-color: #0e1116; background-image: none; }

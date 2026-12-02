@@ -1,5 +1,11 @@
 # BabbleForge
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="web/src/cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 BabbleForge is a desktop speech-masking generator. It produces stationary speech-shaped masking noise, multi-talker babble, and hybrid combinations of the two, at a controlled digital level and across multichannel speaker layouts.
 
 - **V1:** a statistically controlled, reproducible masker with no microphone or calibration.
